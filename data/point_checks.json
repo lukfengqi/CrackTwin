@@ -1,0 +1,50 @@
+{
+  "dev": {
+    "images": 390,
+    "samples": 1865394,
+    "links": 20332854,
+    "distinct_flows": 8859,
+    "max_abs_cut_error": 1.7848833522293717e-11,
+    "sha256": "0b737200f387fc34a01cdbe344a3409f34de8d812f33d47c30353cfe05b2e753"
+  },
+  "pagg": {
+    "images": 97,
+    "samples": 518814,
+    "links": 6973909,
+    "distinct_flows": 1887,
+    "max_abs_cut_error": 1.1254996934439987e-11,
+    "sha256": "f3c6fa5812ebe276166c470359cd60589c0812d94643e1547d396be9a921478a"
+  },
+  "masonry": {
+    "images": 493,
+    "samples": 1760958,
+    "links": 12152011,
+    "distinct_flows": 17538,
+    "max_abs_cut_error": 6.650680006714538e-12,
+    "sha256": "78551c93327b035edb1515c49923c55bc0d31f973ba6bbce5958a9a2aefcf8d9"
+  },
+  "bfdd": {
+    "images": 95,
+    "samples": 470155,
+    "links": 5584678,
+    "distinct_flows": 2895,
+    "max_abs_cut_error": 1.8985701899509877e-11,
+    "sha256": "235f7f0c94577216fd0441f029916ebe258702aa1bd8e54d9c02bf5ec272e84d"
+  },
+  "hrcds": {
+    "images": 178,
+    "samples": 843506,
+    "links": 8067431,
+    "distinct_flows": 4581,
+    "max_abs_cut_error": 1.8985701899509877e-11,
+    "sha256": "7aa4645879dc1276a1583942cccd2d4a2c83ce96f4308d5ed4dc4cdc57f7b83f"
+  },
+  "mm1000": {
+    "images": 184,
+    "samples": 965088,
+    "links": 11537623,
+    "distinct_flows": 3963,
+    "max_abs_cut_error": 1.2732925824820995e-11,
+    "sha256": "37d15e58a5591de88e136a2e838602a9382f54b163515a03656268f227b9c2e4"
+  }
+}
