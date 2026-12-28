@@ -1,0 +1,10 @@
+{
+  "mode": 4,
+  "greedy": 0,
+  "order": 2,
+  "search": 4,
+  "charge": 0.106,
+  "tau": 18.0,
+  "conf": 1.0,
+  "allowance_per_photo": 30.0
+}
