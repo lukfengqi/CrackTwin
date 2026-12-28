@@ -1,0 +1,14 @@
+Group,Collection,Images,Source or evaluation subset
+Mixed,PY-CrackDB [30],82,"Pavements, Paraguay"
+Mixed,Jiang [28],78,Crack instance masks
+Mixed,DamSegment [31],56,Dam surfaces
+Mixed,AeroCrack-Seg [32],50,Aerial pavement images
+Mixed,Imran and Patrascu [33],39,Ground-level pavement subset
+Mixed,SUT-Crack [34],30,Asphalt pavement
+Mixed,CTCD [35],28,Tunnel surfaces
+Mixed,DenseCrack [36],27,Microcracks in cementitious composites
+PAGG,PAGG-Net [37],97,Concrete surfaces
+Crack900,Crack900 v2 [38],493,"Masonry, 359 cross-fitted and 134 outside fitting"
+BFDD,BFDD [39],95,"Façades, visible images, class 1"
+HRCDS,HRCDS [40],178,"Concrete, class 1 checked against polygons"
+XuMM1000,Xu [41],184,Visible images only

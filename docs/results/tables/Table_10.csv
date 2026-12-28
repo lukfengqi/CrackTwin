@@ -1,0 +1,7 @@
+Selection,Score,Final,Wins,Min. seed,Min. deletion,Earlier,Mean prefix,Wins
+Each group,O,−0.32,4,−0.41,−0.39,+0.18,−1.51,0
+Each group,U,+1.28,5,+1.36,+1.22,+0.41,−0.71,1
+All six,O,+0.39,4,+0.32,+0.33,+0.40,−1.38,0
+All six,U,+1.77,6,+1.84,+1.69,+0.59,−0.52,1
+Other five,O,+0.91,5,+0.54,+0.77,+0.40,−1.28,0
+Other five,U,+3.01,6,+2.17,+2.17,+0.71,−0.07,1

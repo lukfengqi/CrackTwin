@@ -1,0 +1,11 @@
+table,caption
+1,Table 1. Sources and uses of the working photographs.
+2,"Table 2. Planning from cached predictions. Actions are totals, charge is the simulated mean per photograph and CPU times are in ms per photograph. The last column reports the 95th percentile across batches."
+3,Table 3. Full-allowance scores (%) and restricted-planner margins (percentage points). The bounds give adjusted 95% intervals. Pass denotes a stable lead.
+4,Table 4. Crack900 at the full allowance. Lengths are mean pixels per photograph and charges are simulated units per photograph.
+5,Table 5. Planner margins (percentage points) against each group’s conventional leader. Switches count batches where sharing at fixed recall turned a planner loss into a lead.
+6,Table 6. Restricted planner versus Marginal at the earlier common stop in masonry. Counts cover 42 batches. Range is the mean share of the budget up to that stop for which the planner trails on conventional F1 and leads on single-credit F1.
+7,Table 7. Reversals among 120 rule pairs per group. Cap and Sharing count full-allowance reversals reproduced by each calculation. Cap only counts additional reversals. Point uses sample-level contacts.
+8,Table 8. Effect of trimming each masonry queue. Differences are trimmed minus original. Score margins are in percentage points and lengths in pixels per photograph.
+9,"Table 9. Restricted planner minus one-step selection at the earlier stop. Scores and recall are in percentage points, exterior length in pixels per photograph and risk in model units. Charge gap is the mean absolute difference in expenditure per photograph."
+10,Table 10. Restricted-planner margins (percentage points) for three comparator choices. Wins count groups with positive margins at the endpoint or over the 30 prefixes.
