@@ -1,0 +1,115 @@
+{
+  "note": "Analytical illustration only. Each unit is one working pixel.",
+  "references": {
+    "P": [
+      {
+        "window": 0,
+        "points": [
+          [
+            10,
+            10
+          ],
+          [
+            18,
+            10
+          ]
+        ]
+      },
+      {
+        "window": 1,
+        "points": [
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            10
+          ]
+        ]
+      },
+      {
+        "window": 2,
+        "points": [
+          [
+            10,
+            10
+          ],
+          [
+            12,
+            10
+          ]
+        ]
+      }
+    ]
+  },
+  "queues": {
+    "short": [
+      {
+        "photo": "P",
+        "id": "a",
+        "group": "a",
+        "risk": 0,
+        "center": [
+          14,
+          10
+        ],
+        "window": 0,
+        "points": [
+          [
+            10,
+            10
+          ],
+          [
+            18,
+            10
+          ]
+        ]
+      }
+    ],
+    "retrace": [
+      {
+        "photo": "P",
+        "id": "b",
+        "group": "b",
+        "risk": 0,
+        "center": [
+          15,
+          10
+        ],
+        "window": 1,
+        "points": [
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            10
+          ]
+        ]
+      },
+      {
+        "photo": "P",
+        "id": "c",
+        "group": "c",
+        "risk": 0,
+        "center": [
+          15,
+          10
+        ],
+        "window": 1,
+        "points": [
+          [
+            10,
+            10
+          ],
+          [
+            20,
+            10
+          ]
+        ]
+      }
+    ]
+  }
+}
