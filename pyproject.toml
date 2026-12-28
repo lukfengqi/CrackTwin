@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cracktwin"
+version = "1.0.0"
+description = "Scoring and replay of interrupted crack inspection queues"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Fengqi Lu"}]
+dependencies = []
+
+[project.optional-dependencies]
+planner = ["numpy>=1.26"]
+replay = ["numpy>=1.26", "matplotlib>=3.8", "Pillow>=10", "reportlab>=4.2"]
+
+[project.scripts]
+cracktwin-score = "cracktwin.scoring:main"
+
+[project.urls]
+Repository = "https://github.com/lukfengqi/CrackTwin"
+
+[tool.setuptools]
+packages = ["cracktwin"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+cracktwin = ["native/*.cpp","replication/compiler.py"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

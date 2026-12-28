@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use the CrackTwin scorer or replay data, cite this release and the original data sources."
+title: "CrackTwin: Scoring interrupted crack review queues"
+type: software
+authors:
+  - family-names: "Lu"
+    given-names: "Fengqi"
+    affiliation: "Guidaojiaotong Polytechnic Institute"
+version: "1.0.0"
+repository-code: "https://github.com/lukfengqi/CrackTwin"
+url: "https://github.com/lukfengqi/CrackTwin"
+abstract: "A centerline scorer, a two-stage planner example and an offline numerical replay of automated crack inspection queues. The replay compares proximity-based and single-credit F1 at different review budgets."
+keywords:
+  - crack inspection
+  - centerline matching
+  - maximum flow
+  - review queues
+  - reproducibility

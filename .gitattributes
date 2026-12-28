@@ -1,0 +1,10 @@
+# The SHA-256 manifest covers the actual bytes, including the archived line endings.
+* -text
+*.py text eol=lf
+*.cpp text eol=lf
+*.sh text eol=lf
+*.ps1 text eol=lf
+*.png binary
+*.npz binary
+*.xz binary
+*.gz binary
